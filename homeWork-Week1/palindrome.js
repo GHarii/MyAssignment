@@ -5,10 +5,9 @@ function reverseString(str) {
     for (let index = array.length - 1; index >= 0; index--) {
         reversed = reversed + array[index];
     }
-
+return reversed ;
 }
 
-reverseString("palindrome")
 
 function checkPalindrome(str) {
     let reversed = reverseString(str); 
